@@ -1,0 +1,12 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        { "type": "host", "value": "cartaotati.solciacaires.com.br" }
+      ],
+      "destination": "https://script.google.com/macros/s/AKfycbwVxY60qJjzRjq8Rb7YA0i5iF-sCtMhmguwhhgOeuR7i__cEL2ncM9k_2klyEPViqg8/exec",
+      "permanent": false
+    }
+  ]
+}
